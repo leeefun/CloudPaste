@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository_owner == 'Leexunhuan743'
+    if: github.repository_owner == 'leeefun'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
